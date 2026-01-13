@@ -1,2 +1,2 @@
 # helm
-Creating help repo
+Creating helm repo
